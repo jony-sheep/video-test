@@ -1,2 +1,2 @@
-# video-collect
+# Inspiration-collection for video
 为了及时收集灵感，将我们日常生活中，刷到的优质视频、看到的优质文案、学到的美学、摄影、绘画、构图等等知识，将它们迅速的收集入库、转换形成可复现的文字
