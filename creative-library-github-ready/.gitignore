@@ -1,0 +1,50 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Runtime data
+data/*
+logs/*
+backups/*
+workbench/*
+vault/*
+outputs/*
+.screenshots/
+
+# Bridge task history
+bridge/tasks.json
+bridge/*.tmp
+
+# Large or private media
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.zip
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local tokens
+server-token.txt
+*token*.txt

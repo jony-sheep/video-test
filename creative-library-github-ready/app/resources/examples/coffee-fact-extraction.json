@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "material_id": "MAT-20261204-001",
+  "segment": {
+    "start_seconds": 3.2,
+    "end_seconds": 8.4
+  },
+  "facts": [
+    {
+      "id": "FACT-001",
+      "kind": "visual",
+      "statement": "咖啡杯位于画面中央偏下，背景为米白色纸张纹理。",
+      "evidence": {
+        "frame_refs": [
+          "F004",
+          "F006"
+        ]
+      },
+      "confidence": 0.94
+    },
+    {
+      "id": "FACT-002",
+      "kind": "text",
+      "statement": "红色手写箭头位于杯口右侧，并指向杯口。",
+      "evidence": {
+        "frame_refs": [
+          "F004",
+          "F008"
+        ]
+      },
+      "confidence": 0.91
+    },
+    {
+      "id": "FACT-003",
+      "kind": "motion",
+      "statement": "片段内镜头持续缓慢推近咖啡杯。",
+      "evidence": {
+        "frame_refs": [
+          "F004",
+          "F006",
+          "F008"
+        ],
+        "time_ranges": [
+          {
+            "start_seconds": 3.2,
+            "end_seconds": 8.4
+          }
+        ]
+      },
+      "confidence": 0.78
+    }
+  ],
+  "changes": [
+    {
+      "start_seconds": 3.2,
+      "end_seconds": 8.4,
+      "statement": "咖啡杯在画面中的占比逐渐增大。",
+      "evidence": {
+        "frame_refs": [
+          "F004",
+          "F008"
+        ],
+        "time_ranges": [
+          {
+            "start_seconds": 3.2,
+            "end_seconds": 8.4
+          }
+        ]
+      }
+    }
+  ],
+  "unknowns": [
+    "无法确认米白色纸张纹理是实拍背景还是后期叠加。"
+  ]
+}
+

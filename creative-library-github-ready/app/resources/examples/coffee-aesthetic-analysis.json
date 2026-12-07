@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "material_id": "MAT-20261204-001",
+  "outcome": "ok",
+  "interpretations": [
+    {
+      "statement": "规整产品摄影上叠加不均匀的红色手写箭头，可能形成人工参与感和工作笔记式的视觉语气。",
+      "based_on_fact_ids": [
+        "FACT-001",
+        "FACT-002"
+      ],
+      "confidence": 0.78
+    }
+  ],
+  "primary_element": {
+    "candidate_key": "P1",
+    "title": "手写标注高亮",
+    "definition": "在写实产品画面上叠加近似手写笔迹的线条或箭头，用来强调局部信息。",
+    "visual_effect": "削弱标准商业图形的规整感，增加手工感和亲近感。",
+    "method": [
+      "准备与主体颜色形成明显对比的手写笔迹素材或手写字体。",
+      "让线条粗细、起笔和收笔保持轻微不均匀。",
+      "标注只覆盖需要强调的区域，不遮挡产品的关键信息。"
+    ],
+    "fixed_parameters": [
+      {
+        "name": "线条边缘",
+        "value": "保持轻微不规则，不使用标准几何箭头"
+      },
+      {
+        "name": "遮挡关系",
+        "value": "标注不得遮住产品主体最关键的识别区域"
+      }
+    ],
+    "variable_parameters": [
+      {
+        "name": "标注形状",
+        "value": "箭头、圆圈、下划线或短批注"
+      },
+      {
+        "name": "标注颜色",
+        "value": "根据背景选择高对比色",
+        "unit": "HEX"
+      },
+      {
+        "name": "出现时长",
+        "value": "0.5–2.0",
+        "unit": "秒"
+      }
+    ],
+    "prerequisites": [
+      "存在清晰的产品主体或信息重点。",
+      "画面留有可以叠加标注的文字安全区域。"
+    ],
+    "applicable_when": [
+      "生活类产品短视频。",
+      "需要强调单一卖点的产品海报。"
+    ],
+    "avoid_when": [
+      "高度克制、强调精密感的奢侈品牌视觉。",
+      "画面主体本身已经被大量文字占满。"
+    ],
+    "reproduction_checks": [
+      "远看仍能识别为手写标注，而不是标准 UI 图标。",
+      "标注端点准确指向需要强调的位置。",
+      "标注没有遮挡主体最重要的识别信息。"
+    ],
+    "evidence_fact_ids": [
+      "FACT-001",
+      "FACT-002",
+      "FACT-003"
+    ],
+    "confidence": 0.84
+  },
+  "secondary_elements": [],
+  "related_element_candidates": [
+    {
+      "suggested_title": "纸张纹理叠层",
+      "relation": "pairs_with",
+      "reason": "纸张纹理和手写标注共同形成工作笔记式的视觉语气，但需要人工确认是否需要独立成卡。",
+      "based_on_fact_ids": [
+        "FACT-001"
+      ],
+      "confidence": 0.72
+    }
+  ],
+  "unknowns": [
+    "纸张纹理的制作方式无法仅凭画面确认。"
+  ],
+  "review_flags": [],
+  "needs_pro_review": false,
+  "pro_review_reasons": []
+}
+

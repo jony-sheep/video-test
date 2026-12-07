@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>灵感经纬｜创意素材图书馆</title>
+  <style>
+    :root { color-scheme: dark; font-family: "Microsoft YaHei", system-ui, sans-serif; background:#0d1721; color:#f2eee4; }
+    * { box-sizing:border-box; }
+    body { margin:0; }
+    main { max-width:1120px; margin:0 auto; padding:56px 24px 90px; }
+    .eyebrow { color:#ff5a36; font-weight:700; letter-spacing:.08em; }
+    h1 { font-size:clamp(56px,11vw,122px); line-height:.92; margin:28px 0 18px; letter-spacing:-.05em; }
+    h2 { font-size:34px; margin:64px 0 20px; }
+    .lead { font-size:20px; line-height:1.8; color:#b9c2c8; max-width:850px; }
+    .flow { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; }
+    .flow div { background:#17232e; border:1px solid #34434f; border-radius:18px; padding:20px; }
+    .flow b { display:block; color:#f5c84b; margin-bottom:8px; }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:18px; }
+    figure { margin:0; background:#141f2a; border:1px solid #34434f; border-radius:18px; overflow:hidden; }
+    img { display:block; width:100%; height:auto; }
+    figcaption { padding:16px 18px; color:#b9c2c8; line-height:1.55; }
+    .poster { border-radius:24px; overflow:hidden; border:1px solid #34434f; }
+    video { display:block; width:100%; border-radius:24px; border:1px solid #34434f; background:#000; }
+    .video-link { display:block; padding:42px 28px; border-radius:24px; border:1px solid #34434f; background:linear-gradient(135deg,#17232e,#263743); color:#f2eee4; text-decoration:none; }
+    .video-link b { display:block; color:#f5c84b; font-size:24px; margin-bottom:10px; }
+    .video-link span { color:#b9c2c8; line-height:1.6; }
+    .metrics { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:14px; }
+    .metric { padding:22px; background:#f2eee4; color:#10151b; border-radius:18px; }
+    .metric strong { display:block; color:#ff5a36; font-size:38px; }
+    footer { margin-top:70px; padding-top:24px; border-top:1px solid #34434f; color:#8e9aa3; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">青空计划 2026 · TRAE × OBSIDIAN</div>
+  <h1>收藏 → 入库 → 复用</h1>
+  <p class="lead">灵感经纬把手机刷到或拍到的视频，变成有证据、有双链、可检索、可复现的创作资产。TRAE 负责从真实关键帧中提取事实、分析审美并生成复现方法。</p>
+  <p class="lead"><a href="https://www.bilibili.com/video/BV1rdkmzbEcA">观看完整真实操作演示</a></p>
+
+  <div class="metrics">
+    <div class="metric"><strong>2</strong>条真实视频实测</div>
+    <div class="metric"><strong>18</strong>个关键帧</div>
+    <div class="metric"><strong>23</strong>条可追溯事实</div>
+    <div class="metric"><strong>11</strong>项自动测试</div>
+  </div>
+
+  <h2>完整工作流</h2>
+  <div class="flow">
+    <div><b>01 手机上传</b>分享后进入持久化队列</div>
+    <div><b>02 证据提取</b>关键帧、接触表、OCR</div>
+    <div><b>03 TRAE 分析</b>先事实，后审美与复现</div>
+    <div><b>04 人工审核</b>Schema 校验后进入 Obsidian</div>
+    <div><b>05 创作调用</b>检索素材并生成参考包</div>
+  </div>
+
+  <h2>宣传海报</h2>
+  <div class="poster"><img src="assets/poster.png" alt="宣传海报"></div>
+
+  <h2>真实操作演示</h2>
+  <a class="video-link" href="https://www.bilibili.com/video/BV1rdkmzbEcA">
+    <b>观看 2 分 46 秒真实操作演示</b>
+    <span>演示视频通过 Bilibili 播放，仓库不提交录屏原始文件。</span>
+  </a>
+
+  <h2>效果图</h2>
+  <div class="gallery">
+    <figure><img src="assets/效果图-01-手机收件.png" alt="手机收件"><figcaption>手机看到，直接进入收件箱。</figcaption></figure>
+    <figure><img src="assets/效果图-02-真实证据链.png" alt="真实证据链"><figcaption>先建立证据，再让 AI 解读。</figcaption></figure>
+    <figure><img src="assets/效果图-03-Trae两阶段分析.png" alt="TRAE分析"><figcaption>TRAE 先提事实，再做审美。</figcaption></figure>
+    <figure><img src="assets/效果图-04-可复现方法卡.png" alt="方法卡"><figcaption>不是“好看”，而是“怎么拍出来”。</figcaption></figure>
+    <figure><img src="assets/效果图-05-Obsidian三卡联动.png" alt="Obsidian三卡"><figcaption>来源、素材、元素形成可追溯关系。</figcaption></figure>
+    <figure><img src="assets/效果图-06-检索与参考包.png" alt="检索参考包"><figcaption>从需求召回素材与创作方法。</figcaption></figure>
+    <figure><img src="assets/效果图-07-实测数据与质量闸门.png" alt="实测数据"><figcaption>真实数据与分层质量闸门。</figcaption></figure>
+    <figure><img src="assets/效果图-08-系统架构.png" alt="系统架构"><figcaption>AI 做它擅长的，人做最终判断。</figcaption></figure>
+  </div>
+
+  <h2>TRAE 使用方式</h2>
+  <p class="lead">TRAE 是核心视觉语义分析节点。输入真实关键帧和证据包，先提取可验证事实，再基于事实生成审美解释、主元素、辅助元素、参数与复现步骤。输出经 JSON Schema 和证据引用双重校验后，才进入 Obsidian。</p>
+
+  <footer>青空计划 2026 · 灵感经纬｜创意素材图书馆</footer>
+</main>
+</body>
+</html>
